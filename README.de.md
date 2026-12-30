@@ -2,6 +2,11 @@
 
 [English](README.md) · **Deutsch**
 
+> [!IMPORTANT]
+> **Inoffizielles Fanprojekt.** *Future Cop: L.A.P.D.* samt Namen und Markenrechten gehört **Electronic Arts Inc.**
+> Precinct Redux steht in keiner Verbindung zu Electronic Arts, wird von Electronic Arts weder unterstützt noch
+> gebilligt und enthält keine Dateien des Originalspiels. Siehe [Haftungsausschluss](#haftungsausschluss-und-rechte-am-original).
+
 Inoffizielle Modernisierung von *Future Cop: L.A.P.D.* (1998): mit Maus und Tastatur unter Windows, in Rust mit
 einem Tauri-Launcher. Bis Version 0.3.0 hieß das Projekt FutureCop.
 Eine einzige EXE von rund 4 MB, ohne .NET oder andere Laufzeit; der Launcher nutzt WebView2, das zu
@@ -23,14 +28,26 @@ für den ist [future_rust_cop](https://github.com/RadiatorTwo/future_rust_cop) d
 auch unter Linux und macOS. Precinct Redux ist für alle, die eine modernisierte Fassung mit Maus und Tastatur
 möchten.
 
-## Rechte am Original
+## Haftungsausschluss und Rechte am Original
 
-*Future Cop: L.A.P.D.* ist 1998 bei **Electronic Arts** erschienen. Alle Rechte am Original, darunter
-Urheberrecht, Marken, Name, Logos, Grafik, Ton, Musik, Videos und Programmcode, liegen bei Electronic
-Arts Inc. oder den jeweiligen Rechteinhabern. Dieses Projekt erhebt darauf keinerlei Anspruch.
+**Rechte.** *Future Cop: L.A.P.D.* ist 1998 bei **Electronic Arts** erschienen. Alle Rechte am Original, darunter der Name
+„Future Cop: L.A.P.D.“, Marken, Logos, Urheberrecht, Grafik, Ton, Musik, Videos und Programmcode, liegen bei Electronic Arts
+Inc. oder den jeweiligen Rechteinhabern. Dieses Projekt erhebt darauf keinerlei Anspruch. Der Name des Originals steht hier
+nur, um zu sagen, mit welchem Spiel Precinct Redux funktioniert.
 
-Precinct Redux ist ein inoffizielles Fanprojekt. Es steht in keiner
-Verbindung zu Electronic Arts und wird von Electronic Arts weder unterstützt noch gebilligt.
+**Keine Verbindung.** Precinct Redux ist ein inoffizielles Fanprojekt. Es steht in keiner Verbindung zu Electronic Arts und wird
+von Electronic Arts weder unterstützt noch gebilligt oder gefördert. Dasselbe gilt für das Los Angeles Police Department und
+die Stadt Los Angeles. Alle übrigen Namen und Marken gehören ihren Inhabern.
+
+**Keine Spielinhalte.** Weder dieses Repository noch die Releases enthalten Dateien des Originalspiels. Nötig ist eine eigene,
+rechtmäßig erworbene Kopie. Bitte hier nicht nach Spieldateien fragen und keine weitergeben.
+
+**Keine Gewähr.** Das Programm wird so bereitgestellt, wie es ist, ohne jede Gewährleistung, und die Nutzung erfolgt auf eigene
+Gefahr. Soweit gesetzlich zulässig, haftet der Autor nicht für Schäden, etwa verlorene Spielstände. Es gelten die Abschnitte 15
+bis 17 der [GPLv3](LICENSE).
+
+**Für Rechteinhaber.** Wenn etwas hier deine Rechte verletzt, eröffne bitte ein
+[Issue](https://github.com/xen-uistudio/PrecinctRedux/issues). Wir kümmern uns zeitnah darum.
 
 ## Hoffnung auf ein Release bei GOG
 

@@ -103,6 +103,7 @@ select:hover { border-color: var(--go); }
 
 .path { user-select: text; overflow-wrap: anywhere; color: var(--soft); font-size: .8rem; line-height: 1.35; margin-bottom: var(--small); }
 .hint { color: var(--soft); min-height: 1.5rem; margin: .6rem 0; }
+.legal { margin-top: .9rem; font-size: .8rem; line-height: 1.35; text-align: center; text-wrap: balance; color: var(--soft); }
 .card .hint { font-size: .85rem; margin: 0 0 .9rem; }
 .bad { color: var(--bad) !important; }
 #error:empty { display: none; }
