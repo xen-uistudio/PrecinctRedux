@@ -26,7 +26,7 @@ pub const ROWS: [(usize, &str); COUNT] = [
 pub type Keys = [[u8; 2]; COUNT];
 
 pub const DEFAULTS: Keys = [
-    [b'W', 0], [b'S', 0], [0, 0], [0, 0], [0x20, 1], [b'X', 0], [0x11, 4], [b'Z', 0], [b'M', 0], [0x09, 0],
+    [b'W', 0], [b'S', 0], [0, 0], [0, 0], [0x20, 1], [b'E', 0], [0x11, 4], [b'Z', 0], [b'M', 0], [0x09, 0],
     [b'A', 0x25], [b'D', 0x27], [0x12, 2], [b'Q', 0], [b'C', 0],
 ];
 

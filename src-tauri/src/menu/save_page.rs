@@ -35,7 +35,7 @@ pub unsafe fn show() {
     RESULT.wr(0u8);
     read();
     let mut p = SavePage {
-        buttons: Buttons::new(vec![button(340, 420, 140, 32, ""), button(492, 420, 128, 32, "Zurück")], Some(0)),
+        buttons: Buttons::new(vec![button(340, 420, 140, 32, ""), button(492, 420, 128, 32, tr("Zurück"))], Some(0)),
         load: LOADING.rd::<u8>() != 0, slot: 0, name: String::new(), note: String::new(), clicked: 0.0,
     };
     p.select(rd::<i32>(TABLE.at() + LAST).clamp(0, COUNT as i32 - 1) as usize);
