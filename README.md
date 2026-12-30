@@ -89,7 +89,7 @@ the launcher.
 | Alt or right mouse button | heavy weapon |
 | Ctrl or middle mouse button | special weapon |
 | Z | jump |
-| X | action |
+| E | action |
 | Q | switch target |
 | M | map |
 | Tab | camera |

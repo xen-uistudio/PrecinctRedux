@@ -70,7 +70,7 @@ sie. „Standardbelegung“ stellt alles zurück.
 | Mittlere Maustaste oder Strg | Spezialwaffe |
 | Q | Ziel wechseln |
 | Z | springen |
-| X | Aktion |
+| E | Aktion |
 | C | verwandeln |
 | M | Karte |
 | Tab | Kamera |

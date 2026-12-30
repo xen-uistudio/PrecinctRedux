@@ -108,7 +108,7 @@ Gesucht wird `game_files\FCopLAPD` neben der EXE und in allen Ordnern darüber.
 | Alt oder rechte Maustaste | schwere Waffe |
 | Strg oder mittlere Maustaste | Spezialwaffe |
 | Z | springen |
-| X | Aktion |
+| E | Aktion |
 | Q | Ziel wechseln |
 | M | Karte |
 | Tab | Kamera |

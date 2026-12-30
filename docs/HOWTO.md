@@ -70,7 +70,7 @@ keys" restores everything.
 | Middle mouse button or Ctrl | special weapon |
 | Q | switch target |
 | Z | jump |
-| X | action |
+| E | action |
 | C | transform |
 | M | map |
 | Tab | camera |
