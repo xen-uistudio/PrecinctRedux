@@ -62,6 +62,10 @@ versions have been tested.
 
 ## Download and play
 
+![Precinct Redux in a mission](docs/images/en/mission.jpg)
+
+**New here?** The [illustrated guide](docs/HOWTO.md) takes you from the download to your first mission.
+
 1. Download the ZIP from the [releases](https://github.com/xen-uistudio/PrecinctRedux/releases) and extract it.
 2. Start `PrecinctRedux.exe`.
 3. In the launcher, import your CD image, ZIP or game folder and click "Play".

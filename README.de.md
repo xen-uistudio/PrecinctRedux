@@ -70,6 +70,10 @@ gewählten Ordner.
 
 ## Herunterladen und spielen
 
+![Precinct Redux im Einsatz](docs/images/de/mission.jpg)
+
+**Neu hier?** Die [bebilderte Anleitung](docs/HOWTO.de.md) führt dich vom Herunterladen bis zum ersten Einsatz.
+
 1. Das ZIP aus den [Releases](https://github.com/xen-uistudio/PrecinctRedux/releases) laden und entpacken.
 2. `PrecinctRedux.exe` starten.
 3. Im Launcher das eigene CD-Abbild, eine ZIP oder den Spielordner importieren und auf „Spielen“ klicken.
