@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Precinct Redux</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="game">
+<div class="space" aria-hidden="true"><i class="floor"></i></div>
+<header class="top">
+  <h1>Precinct<span>Redux</span></h1>
+  <nav role="tablist" aria-label="Bereiche">
+    <button role="tab" aria-selected="true" data-page="game">Start</button>
+    <button role="tab" aria-selected="false" data-page="settings">Einstellungen</button>
+    <button role="tab" aria-selected="false" data-page="controls">Steuerung</button>
+  </nav>
+  <div class="side">
+    <button class="play" disabled>Spielen</button>
+    <div id="language" role="radiogroup" aria-label="Sprache">
+      <button role="radio" data-code="de" lang="de" title="Deutsch">DE</button>
+      <button role="radio" data-code="en" lang="en" title="English">EN</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="game">
+    <div class="hero">
+      <svg class="radar" viewBox="-100 -100 200 200" aria-hidden="true">
+        <defs><linearGradient id="beam" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#38d998" stop-opacity=".45"/><stop offset="1" stop-color="#38d998" stop-opacity="0"/></linearGradient></defs>
+        <g class="rings"><circle r="84"/><circle r="56"/><circle r="28"/><path d="M-84 0H-6M6 0H84M0-84V-6M0 6V84"/></g>
+        <circle class="ticks" r="89.5" pathLength="360"/><circle class="ticks far" r="91" pathLength="360"/>
+        <g class="arcs"><path d="M-68 -68A96 96 0 0 1 0-96"/><path d="M68 68A96 96 0 0 1 0 96"/></g>
+        <g class="sweep"><path d="M0 0V-84A84 84 0 0 0-59.4-59.4Z" fill="url(#beam)"/><path class="edge" d="M0 0V-84"/></g>
+        <g class="blips"><path d="M-38-56l4 4-4 4-4-4z"/><path d="M51-34l4 4-4 4-4-4z"/><path d="M24 50l4 4-4 4-4-4z"/><path d="M-62 18l4 4-4 4-4-4z"/></g>
+        <path class="own" d="M0-6 5 6 0 3-5 6Z"/>
+      </svg>
+      <div>
+        <h2 id="headline"></h2>
+        <p id="status"></p>
+        <button class="play" id="play" disabled>Spielen</button>
+        <div id="progress" role="progressbar" aria-label="Import" aria-valuemin="0" aria-valuemax="100" hidden><i></i></div>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3><label for="version">Spielfassung</label></h3>
+        <select id="version"></select>
+        <p id="path" class="path"></p>
+        <button id="choose" class="link">Vorhandenen Ordner ohne Import benutzen</button>
+      </div>
+      <div class="card">
+        <h3>Spieldaten importieren</h3>
+        <p class="hint">Aus einem CD-Abbild (ISO, BIN), einer ZIP oder einem Ordner von Future Cop: L.A.P.D. (1998). Du kannst die Datei auch hierher ziehen.</p>
+        <div class="buttons"><button id="file">Datei wählen</button><button id="folder">Ordner wählen</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="settings" hidden>
+    <h2>Einstellungen</h2>
+    <div class="cards">
+      <div class="card"><h3>Maus und Bild</h3><div id="picture"></div></div>
+      <div class="card"><h3>Lautstärke</h3><div id="sound"></div></div>
+      <div class="card"><h3>Aussehen</h3><div id="look"></div></div>
+      <div class="card"><h3>Grafik</h3><div id="quality"></div></div>
+    </div>
+  </section>
+  <section id="controls" hidden>
+    <header><h2>Steuerung</h2><button id="defaults">Standardbelegung</button></header>
+    <p id="note" class="hint" aria-live="polite"></p>
+    <div class="cards">
+      <div class="card"><h3>Bewegung</h3><div id="keys0"></div></div>
+      <div class="card"><h3>Waffen und Ziel</h3><div id="keys1"></div></div>
+      <div class="card"><h3>Aktionen und Ansicht</h3><div id="keys2"></div></div>
+    </div>
+  </section>
+  <p id="error" role="alert"></p>
+</main>
+<div id="curtain" hidden><p>Spiel wird gestartet …</p></div>
+<div id="drop" hidden><p>Loslassen, um die Spieldaten zu importieren</p></div>
+<script src="lang.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

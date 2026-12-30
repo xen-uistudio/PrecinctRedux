@@ -1,0 +1,7 @@
+[build]
+# 32 Bit ist Pflicht: der originale Spielcode läuft direkt in diesem Prozess.
+target = "i686-pc-windows-msvc"
+
+[target.i686-pc-windows-msvc]
+# keine Visual-C++-Laufzeit auf dem Ziel-PC nötig
+rustflags = ["-C", "target-feature=+crt-static"]

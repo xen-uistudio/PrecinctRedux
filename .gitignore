@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+target/
+src-tauri/gen/
+*.user
+*.log
+# Originaldateien des Spiels: nie weitergeben
+game_files/
+*.iso
+*.bin
+*.cue
+*.img
+FCopLAPD.exe

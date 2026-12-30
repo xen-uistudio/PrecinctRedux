@@ -1,0 +1,14 @@
+{
+  "productName": "Precinct Redux",
+  "version": "0.4.0",
+  "identifier": "precinctredux.launcher",
+  "build": { "frontendDist": "../ui" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      { "label": "main", "title": "Precinct Redux", "width": 1080, "height": 810, "minWidth": 720, "minHeight": 400, "visible": false, "theme": "Dark", "backgroundColor": "#04080c" }
+    ],
+    "security": { "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src ipc: http://ipc.localhost" }
+  },
+  "bundle": { "active": false, "icon": ["icons/icon.ico"] }
+}
